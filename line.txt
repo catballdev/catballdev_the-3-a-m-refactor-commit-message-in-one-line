@@ -1,0 +1,1 @@
+Tidied up two nearly identical database tables by merging customers into employees, and normalized all 42,817 Friday paychecks to match row 1 (CEO).
